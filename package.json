@@ -19,7 +19,7 @@
     "node": ">=20.9.0"
   },
   "dependencies": {
-    "next": "16.4.5",
+    "next": "16.4.6",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },
@@ -29,7 +29,7 @@
     "@types/react": "19.3.0",
     "@types/react-dom": "19.3.0",
     "eslint": "10.14.0",
-    "eslint-config-next": "16.4.3",
+    "eslint-config-next": "16.4.6",
     "release-kit": "github:n8watkins/release-kit#v2.10.1",
     "tailwindcss": "4.3.3",
     "typescript": "5.9.3",
